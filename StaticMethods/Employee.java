@@ -1,29 +1,28 @@
-package com.staticmethods;
 
 public class Employee {
+		
+		  int id = 1;
+		  String empName = "vishnu";
+		  
+		  static int id2 = 2;
+		  static String empName2 = "Akash";
+		 
 
-    static String companyName;
+	public static void main(String[] args) {
+		
+		Employee obj = new Employee();
+		Employee obj1 = new Employee();
+		obj1.id = 10;
+		
+		
+		System.out.println("Emp id is:"+obj.id);
+		System.out.println("empName is :"+obj.empName);
+		System.out.println("Emp id is:"+obj1.id);
+		System.out.println("empName is :"+obj1.empName);
+		System.out.println("Emp id is:"+id2);
+		System.out.println("empName is :"+empName2);
+		
 
-    int employeeId;
-    String employeeName;
+	}
 
-    static void companyInfo() {
-        companyName = "Infosys";
-        System.out.println("Company Name : " + companyName);
-    }
-
-    void employeeInfo() {
-        employeeId = 1001;
-        employeeName = "Ram";
-
-        System.out.println("Employee ID   : " + employeeId);
-        System.out.println("Employee Name : " + employeeName);
-    }
-
-    public static void main(String[] args) {
-        Employee obj = new Employee();
-
-        companyInfo();     
-        obj.employeeInfo();
-    }
 }
